@@ -192,7 +192,6 @@ public class IEmTradeChannelServiceImpl implements IEmaTradeChannelService {
                 return false;
             }
 
-            // 判读是什么类型支付 返回对应的响应参数 A03-支付窗支付 W02-微信公众号支付 U05-银联云闪付(ApplePay) W06-微信小程序
             if (Constants.channelProd.A03.equals(productId)) {
                 req.setTradeNo(respMap.get("tradeNo"));
             } else if (Constants.channelProd.W02.equals(productId)

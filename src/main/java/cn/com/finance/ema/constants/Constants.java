@@ -121,7 +121,7 @@ public class Constants {
         public final static String U03 = "U03"; //银联二维码被扫
         public final static String U05 = "U05"; //银联云闪付 ApplePay
         public final static String U06 = "U06"; //银联行业码
-        //huanxun子产品
+
         public final static String A9505 = "9505"; //微信公众号支付(JSAPI)
         public final static String A9503 = "9503"; //微信刷卡（反扫）
         public final static String A9527 = "9527"; //支付窗支付(JSAPI)

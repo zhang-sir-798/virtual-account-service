@@ -43,7 +43,7 @@
     <update id="addCash">
         update account
         set balance             = balance + #{acAmt} ,
-            last_dt            = #{lastDt},
+            last_dt             = #{lastDt},
             last_ac_bal_data_id = #{lastAcBalDataId}
         where account_no = #{acNo}
     </update>
@@ -51,7 +51,7 @@
     <update id="subtractCash">
         update account
         set balance             = balance - #{acAmt} ,
-            last_dt            = #{lastDt},
+            last_dt             = #{lastDt},
             last_ac_bal_data_id = #{lastAcBalDataId}
         where account_no = #{acNo}
     </update>
